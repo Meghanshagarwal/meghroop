@@ -43,6 +43,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Free tools (lead-gen / high search intent)
     '/free-website-audit',
     '/seo-checker',
+    '/ai-roi-calculator',
     // Core pages
     '/work',
     '/about',
@@ -63,7 +64,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     } else if (route === '/journal') {
       priority = 0.95
       changeFrequency = 'daily'
-    } else if (route === '/seo-checker' || route === '/free-website-audit') {
+    } else if (route === '/seo-checker' || route === '/free-website-audit' || route === '/ai-roi-calculator') {
       // High-intent, lead-generating tool pages — push them hard.
       priority = 0.95
       changeFrequency = 'weekly'

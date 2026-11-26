@@ -104,6 +104,7 @@ const companyLinks = [
 const resourceLinks = [
   { label: 'Free Website Audit', href: '/free-website-audit' },
   { label: 'Free SEO Checker', href: '/seo-checker' },
+  { label: 'AI ROI Calculator', href: '/ai-roi-calculator' },
   { label: 'Case Studies', href: '/work' },
   { label: 'FAQs', href: '/#faq' },
   { label: 'Privacy Policy', href: '/privacy' },
