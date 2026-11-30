@@ -34,12 +34,11 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://meghroop.tech'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    // 57 chars — within the recommended 50–60 range and keyword-rich.
-    default: 'MeghRoop — Software, AI Automation & Growth Marketing Agency',
+    default: 'MeghRoop | AI Automation, Software & Growth Marketing in India',
     template: '%s | MeghRoop',
   },
   description:
-    'MeghRoop is a Software, AI & Growth agency. We scale businesses with performance marketing, AI automation, custom software, branding and content.',
+    'MeghRoop is an India-based agency for growth marketing, AI automation, custom software, Shopify and WordPress development, and branding.',
   keywords: [
     'AI Engineering Studio',
     'AI Agents',
@@ -69,9 +68,8 @@ export const metadata: Metadata = {
   publisher: 'MeghRoop',
   category: 'Technology',
   openGraph: {
-    title: 'MeghRoop — Software, AI & Growth Agency',
-    description:
-      'MeghRoop is a Software, AI & Growth agency. We scale businesses with performance marketing, AI automation, custom software, branding and content.',
+    title: 'MeghRoop | AI Automation, Software & Growth Marketing',
+    description: 'India-based growth marketing, AI automation, custom software, Shopify and WordPress development, and branding.',
     url: SITE_URL,
     siteName: 'MeghRoop',
     locale: 'en_US',
@@ -88,9 +86,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'MeghRoop — Software, AI & Growth Agency',
-    description:
-      'MeghRoop is a Software, AI & Growth agency. We scale businesses with performance marketing, AI automation, custom software, branding and content.',
+    title: 'MeghRoop | AI Automation, Software & Growth Marketing',
+    description: 'India-based growth marketing, AI automation, custom software, Shopify and WordPress development, and branding.',
     images: ['/opengraph-image'],
   },
   alternates: {

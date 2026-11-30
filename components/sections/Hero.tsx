@@ -46,6 +46,13 @@ export default function Hero() {
           custom software, branding, and content.
         </p>
 
+        <p
+          aria-label="Summary"
+          className="text-sm text-white/[0.5] max-w-2xl mx-auto -mt-2 mb-8 leading-relaxed animate-fade-up [animation-delay:225ms]"
+        >
+          <span className="font-semibold text-white/[0.65]">TL;DR:</span> MeghRoop is an India-based agency combining growth marketing, AI automation, custom software, Shopify and WordPress development, and branding for businesses in India and worldwide.
+        </p>
+
         {/* Service pills */}
         <div className="flex flex-wrap items-center justify-center gap-2 mb-10 animate-fade-up [animation-delay:250ms]">
           {pills.map((pill) => (
