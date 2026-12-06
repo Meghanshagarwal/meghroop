@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: '%s | MeghRoop',
   },
   description:
-    'MeghRoop is an India-based agency for growth marketing, AI automation, custom software, Shopify and WordPress development, and branding.',
+    'MeghRoop is an India-based agency combining growth marketing, AI automation, custom software, Shopify and WordPress development, and branding for businesses in India and worldwide.',
   keywords: [
     'AI Engineering Studio',
     'AI Agents',
