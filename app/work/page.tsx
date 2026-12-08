@@ -16,7 +16,7 @@ async function getProjects(): Promise<Project[]> {
       .from('projects')
       .select('*')
       .order('display_order', { ascending: true })
-    if (data && data.length) return data
+    if (data && data.length) return Array.from(new Map([...defaultProjects, ...(data as Project[])].map((project) => [project.slug || project.id, project])).values()).sort((a, b) => a.display_order - b.display_order)
   } catch {
     /* fall through */
   }
