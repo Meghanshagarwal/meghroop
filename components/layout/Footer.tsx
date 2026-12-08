@@ -142,6 +142,10 @@ export default function Footer() {
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-6">
               Software, AI, branding and growth systems for modern businesses. Made in India. Built for everywhere.
             </p>
+            <div className="mb-6">
+              {/* Partner badge supplied by MeghRoop */}
+              <img src="https://tojqvakckabinrnukral.supabase.co/storage/v1/object/public/portfolio-assets/meta-tech-provider.webp" alt="Meta Tech Provider" width="160" height="90" loading="lazy" className="w-40 h-auto rounded-lg border border-white/10 bg-white" />
+            </div>
             {/* Business address & phone — visible NAP for Local SEO */}
             <address className="not-italic mb-6 space-y-2.5">
               <a
