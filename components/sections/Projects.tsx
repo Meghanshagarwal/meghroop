@@ -31,7 +31,7 @@ const slideVariants = {
 }
 
 export default function Projects({ projects: propProjects }: { projects?: Project[] }) {
-  const projects = propProjects && propProjects.length > 0 ? propProjects : defaultProjects
+  const projects = Array.from(new Map([...defaultProjects, ...(propProjects ?? [])].map((project) => [project.slug || project.id, project])).values()).sort((a, b) => a.display_order - b.display_order)
   const [current, setCurrent] = useState(0)
   const [direction, setDirection] = useState(0)
   const [dragging, setDragging] = useState(false)
